@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diva Shape | Moda &amp; Bienestar — Tienda de Fajas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Barra superior -->
+  <div class="announcement-bar">
+    <span>Envíos a todo el país · Atención personalizada</span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-link" aria-label="Inicio Diva Shape">
+        <div class="brand-logo-square">
+          <span>Diva</span>
+          <span>Shape</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#productos" class="nav-link">Productos</a>
+        <a href="#sobre-nosotros" class="nav-link">Sobre Nosotros</a>
+        <a href="#resenas" class="nav-link">Reseñas</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-box" id="search-box">
+          <input type="search" id="search-input" placeholder="Buscar faja..." aria-label="Buscar producto" />
+          <button type="button" class="icon-btn" id="search-toggle" aria-label="Buscar">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.5-3.5" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+
+        <button type="button" class="icon-btn cart-btn" id="open-cart-btn" aria-label="Abrir carrito">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 6h15l-1.5 9h-12z" stroke-linejoin="round" />
+            <path d="M6 6L5 3H2" stroke-linecap="round" />
+            <circle cx="9.5" cy="19.5" r="1.3" fill="currentColor" />
+            <circle cx="17.5" cy="19.5" r="1.3" fill="currentColor" />
+          </svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Menú">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú móvil -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navegación móvil">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#sobre-nosotros">Sobre Nosotros</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Portada / Hero con video a la izquierda -->
+    <section id="inicio" class="hero-section">
+      <div class="container hero-grid">
+        <!-- Parte izquierda: Video automático en bucle y sin sonido -->
+        <div class="hero-media">
+          <video
+            id="hero-video"
+            class="hero-video"
+            src="fajas Diva Shape.mp4"
+            autoplay
+            loop
+            muted
+            playsinline
+          >
+            Tu navegador no soporta reproducción de video HTML5.
+          </video>
+          <button type="button" class="video-mute-btn" id="video-mute-btn" aria-label="Activar o silenciar sonido">
+            Silenciado
+          </button>
+        </div>
+
+        <!-- Parte derecha: Identidad Diva Shape -->
+        <div class="hero-content">
+          <span class="hero-eyebrow">Moda &amp; Bienestar</span>
+          <h1 class="hero-title">DivaShape</h1>
+          <p class="hero-slogan">Viste linda, siéntete increíble</p>
+          <p class="hero-description">
+            Fajas y prendas moldeadoras diseñadas con telas suaves y compresión equilibrada para realzar tu cintura con comodidad durante todo el día.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#productos" class="btn btn-primary">Comprar ahora</a>
+            <a href="#resenas" class="btn btn-outline">Ver reseñas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Franja de beneficios -->
+    <section class="benefits-strip" aria-label="Beneficios de la tienda">
+      <div class="container benefits-grid">
+        <div class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true">◆</span>
+          <span>Calidad Garantizada</span>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true">✦</span>
+          <span>Envíos Rápidos</span>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true">❖</span>
+          <span>Atención Personalizada</span>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true">♡</span>
+          <span>Moda que Resalta tu Belleza</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Productos -->
+    <section id="productos" class="section products-section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-subtitle">Colección DivaShape</span>
+            <h2 class="section-title">Nuestros Productos</h2>
+          </div>
+
+          <div class="product-controls">
+            <label for="category-filter" class="sr-only">Filtrar por categoría</label>
+            <select id="category-filter" class="select-control">
+              <option value="all">Todos los productos</option>
+              <option value="cinturillas">Corsets &amp; Cinturillas</option>
+              <option value="bodys">Bodys &amp; Enterizos</option>
+              <option value="shorts">Fajas Short</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="section-helper">
+          Haz clic sobre cualquier producto para ver su descripción completa, elegir talla y agregarlo al carrito.
+        </p>
+
+        <div class="products-grid" id="products-grid">
+          <!-- Renderizado dinámicamente por app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section id="sobre-nosotros" class="section about-section">
+      <div class="container about-box">
+        <span class="section-subtitle">Nuestra Esencia</span>
+        <h2 class="section-title">Sobre Nosotros</h2>
+        <p class="about-text">
+          En <strong>Diva Shape</strong> creemos que el bienestar y la elegancia comienzan por sentirte cómoda en tu propia piel. Creamos prendas moldeadoras pensadas para acompañarte en tu rutina diaria o en ocasiones especiales, combinando ajuste anatómico, acabados delicados en tonos nude, rosado y clásico negro, y soporte real sin sacrificar tu libertad de movimiento.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sección de Reviews (Reseñas de demostración) -->
+    <section id="resenas" class="section reviews-section">
+      <div class="container">
+        <div class="reviews-header">
+          <div>
+            <span class="section-subtitle">Opiniones sobre nuestras prendas</span>
+            <h2 class="section-title">La belleza corporal siempre importa</h2>
+          </div>
+
+          <div class="reviews-summary-card" id="reviews-summary-card">
+            <div class="summary-score">
+              <span class="score-number" id="average-rating-number">4.8</span>
+              <div>
+                <div class="stars-display" id="average-rating-stars" aria-label="Calificación promedio">★★★★★</div>
+                <div class="score-caption" id="reviews-count-caption">9 reseñas de demostración</div>
+              </div>
+            </div>
+            <button type="button" class="btn btn-primary" id="toggle-review-form-btn">
+              Escribir una reseña
+            </button>
+          </div>
+        </div>
+
+        <!-- Aviso obligatorio de contenido de demostración y opción para sustituir -->
+        <div class="demo-notice-bar" id="demo-notice-bar">
+          <div class="demo-notice-text">
+            <strong>Contenido de demostración:</strong>
+            <span id="demo-notice-message">
+              Las reseñas precargadas y sus imágenes ilustrativas son ejemplos iniciales para mostrar la tienda y no corresponden a clientas reales. Cuando comiences a recibir opiniones auténticas, puedes ocultar o sustituir las de demostración.
+            </span>
+          </div>
+          <div class="demo-notice-actions">
+            <button type="button" class="btn btn-sm btn-outline" id="toggle-demo-reviews-btn">
+              Sustituir / ocultar reseñas demo
+            </button>
+          </div>
+        </div>
+
+        <!-- Formulario para publicar nueva reseña -->
+        <div class="review-form-panel" id="review-form-panel" hidden>
+          <div class="review-form-header">
+            <h3>Escribir una reseña</h3>
+            <button type="button" class="close-panel-btn" id="close-review-form-btn" aria-label="Cerrar formulario">×</button>
+          </div>
+          <form id="review-form" class="review-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="review-author">Tu nombre</label>
+                <input type="text" id="review-author" required maxlength="40" placeholder="Ej. Laura M." />
+              </div>
+              <div class="form-group">
+                <label for="review-product">Producto</label>
+                <select id="review-product" required>
+                  <!-- Se llena dinámicamente -->
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Calificación</label>
+                <div class="star-picker" id="star-picker" role="radiogroup" aria-label="Seleccionar calificación">
+                  <button type="button" data-value="1" aria-label="1 estrella">★</button>
+                  <button type="button" data-value="2" aria-label="2 estrellas">★</button>
+                  <button type="button" data-value="3" aria-label="3 estrellas">★</button>
+                  <button type="button" data-value="4" aria-label="4 estrellas">★</button>
+                  <button type="button" data-value="5" class="active" aria-label="5 estrellas">★</button>
+                </div>
+                <input type="hidden" id="review-rating" value="5" />
+              </div>
+
+              <div class="form-group">
+                <label for="review-photo-choice">Foto ilustrativa del producto (opcional)</label>
+                <select id="review-photo-choice">
+                  <option value="">Sin fotografía</option>
+                  <option value="img/ref-cintura-nude.jpg">Silueta BodyShaper Nude (referencia)</option>
+                  <option value="img/corset-rosa.jpg">Corset Cinturilla Rosa</option>
+                  <option value="img/cinturilla-negra.jpg">Cinturilla Ajustable Negra</option>
+                  <option value="img/faja-moldeadora-nude.jpg">Faja Moldeadora Nude</option>
+                  <option value="img/faja-short-rosa.jpg">Faja Short Rosa</option>
+                  <option value="img/body-escote-v.jpg">Body Escote en V</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="review-comment">Tu opinión</label>
+              <textarea id="review-comment" rows="3" required maxlength="360" placeholder="Cuéntanos cómo te sentiste con la prenda, la comodidad y el ajuste..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Publicar reseña</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Filtros de reseñas -->
+        <div class="reviews-filters">
+          <div class="filter-group">
+            <label for="filter-review-product">Filtrar por producto:</label>
+            <select id="filter-review-product" class="select-control">
+              <option value="all">Todos los productos</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="filter-review-rating">Filtrar por calificación:</label>
+            <select id="filter-review-rating" class="select-control">
+              <option value="all">Todas las calificaciones</option>
+              <option value="5">5 estrellas</option>
+              <option value="4">4 estrellas</option>
+              <option value="3">3 estrellas o menos</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Grid de tarjetas de reseñas -->
+        <div class="reviews-grid" id="reviews-grid">
+          <!-- Renderizado dinámicamente por app.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contacto" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-logo-square">
+          <span>Diva</span>
+          <span>Shape</span>
+        </div>
+        <p class="footer-tagline">Moda &amp; Bienestar</p>
+      </div>
+
+      <div class="footer-newsletter">
+        <p class="newsletter-title">Suscríbete y recibe ofertas exclusivas</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" id="newsletter-email" required placeholder="Tu correo electrónico" aria-label="Tu correo electrónico" />
+          <button type="submit" class="btn btn-primary">Suscribirse</button>
+        </form>
+        <p class="newsletter-msg" id="newsletter-msg" aria-live="polite"></p>
+      </div>
+
+      <div class="footer-socials">
+        <a href="#contacto" aria-label="Instagram" class="social-pill">IG</a>
+        <a href="#contacto" aria-label="Facebook" class="social-pill">FB</a>
+        <a href="#contacto" aria-label="TikTok" class="social-pill">TT</a>
+        <a href="#contacto" aria-label="WhatsApp" class="social-pill social-wa">WA</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Diva Shape · Moda &amp; Bienestar. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Modal de detalle del producto (imagen a un lado, descripción + agregar al carrito al otro) -->
+  <div class="modal-backdrop" id="product-modal" hidden>
+    <div class="product-modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-product-title">
+      <button type="button" class="modal-close-btn" id="close-product-modal" aria-label="Cerrar detalle">×</button>
+      <div class="product-modal-body">
+        <div class="product-modal-media">
+          <img id="modal-product-img" src="" alt="" />
+        </div>
+        <div class="product-modal-info">
+          <span class="modal-category-badge" id="modal-product-category"></span>
+          <h3 id="modal-product-title"></h3>
+          <p class="modal-product-price" id="modal-product-price"></p>
+          <p class="modal-product-desc" id="modal-product-desc"></p>
+          <ul class="modal-product-features" id="modal-product-features"></ul>
+
+          <div class="modal-selectors">
+            <div class="selector-group">
+              <label for="modal-size-select">Talla:</label>
+              <select id="modal-size-select" class="select-control">
+                <option value="XS">XS</option>
+                <option value="S">S</option>
+                <option value="M" selected>M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+              </select>
+            </div>
+            <div class="selector-group">
+              <label for="modal-qty-input">Cantidad:</label>
+              <input type="number" id="modal-qty-input" min="1" max="10" value="1" class="qty-input" />
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-full" id="modal-add-to-cart-btn">
+            Agregar al carrito
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Drawer del Carrito (sin método de pago) -->
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Tu Carrito</h3>
+      <button type="button" class="modal-close-btn" id="close-cart-btn" aria-label="Cerrar carrito">×</button>
+    </div>
+
+    <div class="cart-items" id="cart-items">
+      <!-- Renderizado dinámicamente por app.js -->
+    </div>
+
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-total-row">
+        <span>Total estimado:</span>
+        <strong id="cart-total">$0.00 USD</strong>
+      </div>
+      <p class="cart-note">
+        Esta tienda no solicita métodos de pago en línea. Confirma tu selección para guardar el resumen de tu pedido.
+      </p>
+      <button type="button" class="btn btn-primary btn-full" id="confirm-order-btn">
+        Confirmar selección
+      </button>
+      <button type="button" class="btn btn-outline btn-full" id="clear-cart-btn">
+        Vaciar carrito
+      </button>
+      <div class="order-feedback" id="order-feedback" hidden></div>
+    </div>
+  </aside>
+
+  <!-- Notificación flotante -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
